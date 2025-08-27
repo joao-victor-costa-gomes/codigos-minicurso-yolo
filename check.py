@@ -1,0 +1,4 @@
+# CÓDIGO PARA CHECAR SE O ULTRALYTICS FOI INSTALADO CORRETAMENTE
+
+import ultralytics
+ultralytics.checks()
